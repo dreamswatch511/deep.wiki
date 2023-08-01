@@ -28,6 +28,6 @@ The compatibility and interoperability of atm kiosks have the absence of establi
 
 Setting up health kiosks requires significant up-front expenses, such as buying hardware and [developing software.](https://ventsabout.com/why-is-a-health-kiosk-machine-important-for-telecare/) Health kiosk deployment must be assessed for its financial viability and possible ROI by healthcare institutions, taking into account things like patient utilization, operational efficiency improvements, and better patient outcomes.
 
-        **Conclusion**.
+   Conclusion
 
 While there are obstacles for atm kiosks to overcome, it's vital to remember that technical breakthroughs, rising patient acceptability, and regulatory developments can all assist. Health kiosks have the potential to play a bigger role in the delivery of healthcare if healthcare organizations continue to invest in their development and acknowledge the advantages of self-service platforms.
